@@ -6,6 +6,7 @@
     android:layout_height="match_parent"
     tools:context=".FragmentOne">
 
+
     <TextView
         android:id="@+id/text_one"
         android:layout_width="match_parent"
@@ -19,5 +20,93 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/current_courses"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="100dp"
+        android:text="Current Courses:"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.503" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome Back!"
+        android:textSize="30dp"
+        app:layout_constraintBottom_toTopOf="@id/profile_picture"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/profile_picture"
+        android:layout_width="119dp"
+        android:layout_height="130dp"
+        android:layout_marginBottom="350dp"
+        android:src="@drawable/profilepicture"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.469"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.501" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="49dp"
+        android:layout_height="333dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="60dp"
+        android:src="@drawable/neural_network_logo_human_brain_emblem_vector_31608649_1_1"
+        app:layout_constraintBottom_toTopOf="@id/text_one"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.469"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="130dp"
+        android:layout_height="90dp"
+        android:src="@drawable/screenshot_2023_05_09_205930"
+        app:layout_constraintBottom_toTopOf="@id/text_one"
+        app:layout_constraintEnd_toStartOf="@id/imageView7"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="133dp"
+        android:layout_height="90dp"
+        android:src="@drawable/screenshot_2023_05_09_210104"
+        app:layout_constraintBottom_toTopOf="@id/text_one"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imageView6"/>
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="254dp"
+        android:layout_height="96dp"
+        android:layout_marginTop="12dp"
+        android:src="@drawable/screenshot_2023_05_09_210221"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/current_courses" />
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="254dp"
+        android:layout_height="106dp"
+        android:layout_marginTop="4dp"
+        android:src="@drawable/screenshot_2023_05_09_210410"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageView8" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

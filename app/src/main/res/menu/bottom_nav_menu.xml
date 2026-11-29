@@ -8,22 +8,23 @@
 
     <item
         android:id="@+id/navigation_first"
-        android:icon="@drawable/ic_home_black_24dp"
-        android:title="First" />
+        android:icon="@drawable/home_selector"
+        android:title="Home"
+        android:layout_gravity="center"/>
 
     <item
         android:id="@+id/navigation_second"
-        android:icon="@drawable/ic_dashboard_black_24dp"
-        android:title="Second" />
+        android:icon="@drawable/course_selector"
+        android:title="Courses" />
 
     <item
         android:id="@+id/navigation_third"
-        android:icon="@drawable/ic_notifications_black_24dp"
-        android:title="Third" />
+        android:icon="@drawable/tutor_selector"
+        android:title="Tutor" />
 
     <item
         android:id="@+id/navigation_fourth"
-        android:icon="@drawable/ic_star_1"
-        android:title="Fourth" />
+        android:icon="@drawable/settings_selector"
+        android:title="Settings" />
 
 </menu>

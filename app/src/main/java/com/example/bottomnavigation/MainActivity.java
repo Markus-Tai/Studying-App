@@ -4,6 +4,7 @@ import android.os.Bundle;
 
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.navigation.NavController;
 import androidx.navigation.Navigation;
@@ -26,10 +27,11 @@ public class MainActivity extends AppCompatActivity {
 
         // This is the nav_view "container" as laid out in the XML file
         BottomNavigationView navView = findViewById(R.id.nav_view);
+        navView.setItemIconTintList(null);
 
         // This sets up the items in the bottom navigation bar. In this case, we have four
         // items, as indicated by the four menu IDs (R.id.navigation_first, etc.)
-        // On startup, the first menu
+        // On startup, the first menu455
         AppBarConfiguration appBarConfiguration = new AppBarConfiguration.Builder(
                 R.id.navigation_first, R.id.navigation_second, R.id.navigation_third, R.id.navigation_fourth)
                 .build();
@@ -40,6 +42,9 @@ public class MainActivity extends AppCompatActivity {
         // These two lines sets up the navigation controller using the above components
         NavigationUI.setupActionBarWithNavController(this, navController, appBarConfiguration);
         NavigationUI.setupWithNavController(binding.navView, navController);
+
+
     }
+
 
 }

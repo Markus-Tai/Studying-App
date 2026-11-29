@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FragmentTutorChat">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:layout_width="183dp"
+        android:layout_height="49dp"
+        android:layout_marginTop="210dp"
+        android:layout_marginLeft="115dp"
+        android:fontFamily="@font/inter"
+        android:text="Samantha Cham"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="101dp"
+        android:layout_height="149dp"
+        android:src="@drawable/profilepicture"
+        android:layout_gravity="center"
+        android:layout_marginBottom="150dp"/>
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="371dp"
+        android:layout_height="61dp"
+        android:src="@drawable/screenshot_2023_05_09_195258"
+        android:layout_marginBottom="40dp"
+        android:layout_gravity="center"/>
+
+    <EditText
+        android:id="@+id/textBox"
+        android:layout_width="298dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginLeft="35dp"
+        android:layout_marginBottom="50dp"
+        android:background="#C5C4C4" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_baseline_send_24"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="51dp"
+        android:layout_marginLeft="334dp"/>
+
+
+</FrameLayout>

@@ -10,28 +10,29 @@
       to each item in the bottom navigation bar
     -->
 
+
     <fragment
         android:id="@+id/navigation_first"
         android:name="com.example.bottomnavigation.FragmentOne"
-        android:label="First"
+        android:label="NeuroNet"
         tools:layout="@layout/fragment_one" />
 
     <fragment
         android:id="@+id/navigation_second"
         android:name="com.example.bottomnavigation.FragmentTwo"
-        android:label="Second"
+        android:label="NeuroNet"
         tools:layout="@layout/fragment_two" />
 
     <fragment
         android:id="@+id/navigation_third"
         android:name="com.example.bottomnavigation.FragmentThree"
-        android:label="Third"
+        android:label="NeuroNet"
         tools:layout="@layout/fragment_three" />
 
     <fragment
         android:id="@+id/navigation_fourth"
         android:name="com.example.bottomnavigation.FragmentFour"
-        android:label="Fourth"
+        android:label="NeuroNet"
         tools:layout="@layout/fragment_four" />
 
 </navigation>
